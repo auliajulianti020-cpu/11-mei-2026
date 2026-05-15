@@ -1,0 +1,24 @@
+{
+  "name": "tugas-01",
+  "version": "1.0.0",
+  "description": "ini adalah aplikasi web sederhana dibuat menggunakan Node",
+  "homepage": "https://github.com/auliajulianti020-cpu/11-mei-2026#readme",
+  "bugs": {
+    "url": "https://github.com/auliajulianti020-cpu/11-mei-2026/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/auliajulianti020-cpu/11-mei-2026.git"
+  },
+  "license": "ISC",
+  "author": "auliajulianti",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "module": "^2.0.0"
+  }
+}
