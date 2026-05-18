@@ -2,6 +2,9 @@
   "name": "tugas-01",
   "version": "1.0.0",
   "description": "ini adalah aplikasi web sederhana dibuat menggunakan Node",
+  "keywords": [
+    "iot"
+  ],
   "homepage": "https://github.com/auliajulianti020-cpu/11-mei-2026#readme",
   "bugs": {
     "url": "https://github.com/auliajulianti020-cpu/11-mei-2026/issues"
@@ -20,5 +23,6 @@
   "dependencies": {
     "express": "^5.2.1",
     "module": "^2.0.0"
-  }
+  },
+  "devDependencies": {}
 }
